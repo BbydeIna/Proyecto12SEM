@@ -1,0 +1,23 @@
+<!-- DÍAS DE LA SEMANA -->
+<div class="hex-container">
+  <div
+    class="hex"
+    *ngFor="let day of days; let i = index"
+    [ngStyle]="{ 'background-color': getHexagonColor(i) }"
+  >
+    {{ day }}
+  </div>
+</div>
+
+<!-- BOTONES DE ESTADO -->
+<div class="status-container">
+  <div class="hex clickable" (click)="selectStatus('green')">
+    <p>Victoria</p>
+  </div>
+  <div class="hex clickable" (click)="selectStatus('orange')">
+    <p>Lento</p>
+  </div>
+  <div class="hex clickable" (click)="selectStatus('red')">
+    <p>Retroceso</p>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+.hex-container, .status-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px;
+  flex-wrap: wrap;
+}
+
+.hex {
+  width: 60px;
+  height: 60px;
+  background-color: #ccc;
+  clip-path: polygon(
+    25% 0%, 75% 0%, 100% 50%,
+    75% 100%, 25% 100%, 0% 50%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  cursor: default;
+}
+
+.clickable {
+  cursor: pointer;
+  background-color: #888;
+}
+
+.clickable p {
+  margin: 0;
+  font-size: 12px;
+}
