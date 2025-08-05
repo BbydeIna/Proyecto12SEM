@@ -1,0 +1,16 @@
+ :host {
+      ion-content {
+        --background: linear-gradient(135deg, #4251b3fc, #384193, #1f2657);
+      }
+    }
+
+.custom-toolbar {
+  --background: #4049c3; /* Azul oscuro */
+  color: #ffffff;
+
+  ion-title,
+  ion-buttons,
+  ion-menu-button {
+    color: #ffffff;
+  }
+}

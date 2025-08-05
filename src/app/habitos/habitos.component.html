@@ -1,0 +1,95 @@
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Todos los Habitos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<br>
+
+<ion-content [fullscreen]="true" class="content-container">
+  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 16px;">
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/1a/39/ca/1a39cac4c59bd3ea1019557b945c4e9d.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Beber Agua</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">80% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/e9/60/d0/e960d0e14fd15ca821112b3c9f90e5dd.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Leer 20 Min</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">50% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/59/6f/ab/596fabf83cf80cb0c4a19acf9c1ca17e.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Caminar 30 Min</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">70% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/32/de/d7/32ded729968ac49a41df55b82d4d5fab.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Dormir 8h</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">90% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/bc/b4/37/bcb4373b53fb31a5f90d5804cb08c980.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Evitar Azúcar</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">40% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/d6/5d/eb/d65deba3d93e328e33ecc1965d08fa27.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Meditar 10 Min</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">60% completado</p>
+    </div>
+
+        <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/6b/d0/19/6bd0196e2cee7ace12117e2f40c4e9e6.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Estirar 5 Min</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">45% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/2c/02/15/2c02152b5eb3f804fe9e76189cd26af3.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Escribir Diario</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">30% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/18/85/0a/18850a868b6a89b2ddf414f85ccfd5e3.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Organizar Espacio</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">65% completado</p>
+    </div>
+
+    <div style="background-color: white; padding: 16px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;">
+      <img src="https://i.pinimg.com/736x/69/e4/17/69e41720bfd84c09eae992c22e55a131.jpg" alt="Hábito" style="width: 80px; height: 80px; object-fit: cover;">
+      <h3 style="color: blue; margin-top: 8px;">Respirar Profundo</h3>
+      <p style="margin-top: 4px; font-weight: bold; color: blue;">70% completado</p>
+    </div>
+
+
+  </div>
+
+
+</ion-content>
+

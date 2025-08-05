@@ -1,17 +1,104 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Estadísticas</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+
+
+
+<ion-content [fullscreen]="true" class="custom-content">
+  <div class="container">
+
+    <!-- Objetivo de hoy -->
+    <div class="main-card">
+      <div class="main-card-header">
+        <h2 class="main-title">Objetivo de hoy</h2>
+        <button class="add-button" (click)="addRoutine()">Añadir</button>
+      </div>
+
+      <div class="sub-cards-row">
+        <div class="sub-card" *ngFor="let routine of routines">
+          <img [src]="routine.img" alt="Imagen rutina" class="sub-card-image" />
+          <div class="sub-card-content">
+            <h3 class="sub-card-title">{{ routine.title }}</h3>
+            <p class="sub-card-desc">{{ routine.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br />
+
+    <!-- Progreso -->
+    <div class="progress-header">
+      <h2 class="progress-title">Progreso</h2>
+      <div class="progress-buttons">
+        <button [class.active]="viewMode === 'weekly'" (click)="setViewMode('weekly')">Semanal</button>
+        <button [class.active]="viewMode === 'monthly'" (click)="setViewMode('monthly')">Mensual</button>
+      </div>
+    </div>
+
+    <div class="main-card">
+      <h3 class="progress-subtitle">
+        Estadísticas de los {{ viewMode === 'weekly' ? 7 : 12 }} días
+      </h3>
+
+      <!-- Gráfica de barras -->
+      <div class="chart-placeholder">
+        <div class="chart-bars">
+          <div class="chart-bar" *ngFor="let val of currentData" [style.height.%]="val"></div>
+        </div>
+        <div class="chart-labels">
+          <div class="chart-label" *ngFor="let label of labels">{{ label }}</div>
+        </div>
+      </div>
+    </div>
+<br><br>
+    <!-- Última Actividad -->
+    <h2 class="section-title">Última Actividad</h2>
+
+    <div
+      class="cards-grid-notificacion"
+      style="display: flex; flex-direction: column; gap: 12px; max-width: 350px;"
+    >
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img
+          src="https://i.pinimg.com/736x/c8/a0/e3/c8a0e3bec33d1ac1489e49771ddba801.jpg"
+          alt="Imagen"
+          style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;"
+        />
+        <ion-card-header style="margin: 0; color: black;">Tamar 300 ml de agua</ion-card-header>
+      </ion-card>
+
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img
+          src="https://i.pinimg.com/736x/c9/6b/f4/c96bf4c8c86822adad576985bb2e5786.jpg"
+          alt="Imagen"
+          style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;"
+        />
+        <ion-card-header style="margin: 0; color: black;">Camina 10 minutos</ion-card-header>
+      </ion-card>
+
+
+    </div>
+  </div>
 </ion-content>

@@ -1,11 +1,30 @@
+import { Component, inject } from '@angular/core';
+import {
+  IonHeader,
+  IonToolbar,
+  IonButtons,
+  IonMenuButton,
+  IonTitle,
+  IonContent
+} from '@ionic/angular/standalone';
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-week',
   templateUrl: './week.component.html',
   styleUrls: ['./week.component.scss'],
-  imports: [CommonModule]
+  standalone: true,
+  imports: [
+    CommonModule,
+    RouterModule,
+    IonHeader,
+    IonToolbar,
+    IonButtons,
+    IonMenuButton,
+    IonTitle,
+    IonContent,
+  ],
 })
 export class WeekComponent {
   days = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];

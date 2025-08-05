@@ -1,0 +1,75 @@
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Notificaciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<br>
+
+
+
+
+<ion-content [fullscreen]="true" class="content-container">
+  <div  style="display: flex; flex-direction: column; gap: 12px; padding: 16px;">
+
+    <div style="display: flex; background-color: white; padding: 12px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); align-items: center;">
+      <img alt="" src="https://i.pinimg.com/736x/1a/39/ca/1a39cac4c59bd3ea1019557b945c4e9d.jpg" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover; margin-right: 12px;">
+      <div>
+        <p style="margin: 0; font-weight: 600; color: black;">Beber Agua</p>
+        <p style="margin: 0; font-size: 12px; color: gray;">hace 5 minutos</p>
+      </div>
+    </div>
+
+    <div style="display: flex; background-color: white; padding: 12px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); align-items: center;">
+      <img alt="" src="https://i.pinimg.com/736x/e9/60/d0/e960d0e14fd15ca821112b3c9f90e5dd.jpg" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover; margin-right: 12px;">
+      <div>
+        <p style="margin: 0; font-weight: 600; color: black;">Leer 20 Min</p>
+        <p style="margin: 0; font-size: 12px; color: gray;">hace 10 minutos</p>
+      </div>
+    </div>
+
+    <div style="display: flex; background-color: white; padding: 12px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); align-items: center;">
+      <img alt="" src="https://i.pinimg.com/736x/59/6f/ab/596fabf83cf80cb0c4a19acf9c1ca17e.jpg" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover; margin-right: 12px;">
+      <div>
+        <p style="margin: 0; font-weight: 600; color: black;">Caminar 30 Min</p>
+        <p style="margin: 0; font-size: 12px; color: gray;">hace 20 minutos</p>
+      </div>
+    </div>
+
+    <div style="display: flex; background-color: white; padding: 12px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); align-items: center;">
+      <img alt="" src="https://i.pinimg.com/736x/32/de/d7/32ded729968ac49a41df55b82d4d5fab.jpg" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover; margin-right: 12px;">
+      <div>
+        <p style="margin: 0; font-weight: 600; color: black;">Dormir 8h</p>
+        <p style="margin: 0; font-size: 12px; color: gray;">hace 1 hora</p>
+      </div>
+    </div>
+
+    <div style="display: flex; background-color: white; padding: 12px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); align-items: center;">
+      <img alt="" src="https://i.pinimg.com/736x/bc/b4/37/bcb4373b53fb31a5f90d5804cb08c980.jpg" style="width: 50px; height: 50px; border-radius: 8px; object-fit: cover; margin-right: 12px;">
+      <div>
+        <p style="margin: 0; font-weight: 600; color: black;">Evitar Azúcar</p>
+        <p style="margin: 0; font-size: 12px; color: gray;">hace 2 horas</p>
+      </div>
+    </div>
+
+  </div>
+
+</ion-content>

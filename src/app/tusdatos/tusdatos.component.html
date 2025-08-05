@@ -1,0 +1,103 @@
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Tus Datos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+  <ion-content [fullscreen]="true" class="content-container">
+
+  <!-- Tu card calendario arriba -->
+  <ion-card class="calendar-card">
+    <ion-card-content>
+      <ion-datetime
+        presentation="date"
+        placeholder="Selecciona fecha"
+        class="calendar-datetime">
+      </ion-datetime>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Card abajo -->
+<ion-card class="habits-card">
+  <ion-card-header>
+    <ion-card-title class="habits-title">
+      Complete hábitos para tener un mejor día
+    </ion-card-title>
+  </ion-card-header>
+  <ion-card-content>
+    <!-- Aquí tu contenido -->
+  </ion-card-content>
+</ion-card>
+
+<ion-card class="streak-card">
+  <ion-card-header>
+    <ion-card-title class="streak-title">
+      Días de racha
+    </ion-card-title>
+  </ion-card-header>
+  <ion-card-content class="streak-content">
+    <div class="streak-number">5</div>
+    <div class="streak-label">Racha más larga</div>
+    <div class="streak-number">12</div>
+  </ion-card-content>
+</ion-card>
+
+
+<div class="stats-container">
+  <div class="stats-row">
+    <ion-card class="stats-card">
+  <ion-card-content>
+    <div class="stats-number">
+      5
+    </div>
+    <div class="stats-label">Días activos esta semana</div>
+  </ion-card-content>
+</ion-card>
+
+
+    <ion-card class="stats-card">
+      <ion-card-content>
+        <div class="stats-number">12</div>
+        <div class="stats-label">Racha este mes</div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <div class="stats-row">
+    <ion-card class="stats-card">
+      <ion-card-content>
+        <div class="stats-number">20</div>
+        <div class="stats-label">Total de días cumplidos</div>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card class="stats-card">
+      <ion-card-content>
+        <div class="stats-number">7</div>
+        <div class="stats-label">Racha personal mejor</div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</div>
+
+</ion-content>
+

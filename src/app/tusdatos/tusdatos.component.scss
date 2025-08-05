@@ -1,0 +1,198 @@
+:host {
+  ion-content {
+    --background: linear-gradient(135deg, #4251b3fc, #384193, #1f2657);
+  }
+}
+
+.custom-toolbar {
+  --background: #4049c3; /* Azul oscuro */
+  color: #ffffff;
+
+  ion-title,
+  ion-buttons,
+  ion-menu-button {
+    color: #ffffff;
+  }
+}
+
+.calendar-card {
+  background: #0c134c; /* card blanco */
+  margin: 16px;
+  border-radius: 12px;
+  padding: 16px;
+  color: #4049c3; /* texto azul del sistema */
+}
+
+/* Para que los labels, placeholders y textos del datetime también sean azules */
+.calendar-card ion-label,
+.calendar-card ion-datetime {
+  color: #ffffff;
+}
+
+/* Placeholder y texto azul */
+.calendar-datetime::part(text-input) {
+  color: #4049c3;
+}
+
+/* Estilos específicos para el calendario */
+.calendar-datetime {
+  --background: #0c134c;
+
+  --calendar-month-color: #4049c3;
+  --calendar-weekday-color: #4049c3;
+  --calendar-day-color: #4049c3;
+
+  --calendar-day-selected-background: #4049c3;
+  --calendar-day-selected-color: #ffffff;
+
+  --calendar-day-today-background: #4049c3;
+  --calendar-day-today-color: #ffffff;
+}
+
+
+
+.habits-card {
+  width: 92%;
+  margin: 16px auto;
+  border-radius: 12px;
+  background: #ffffff; /* fondo blanco */
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.habits-title {
+  color: #4049c3;
+  font-weight: bold;
+  margin: 0;
+  font-size: 1rem;
+}
+
+
+.streak-card {
+  width: 92%;
+  margin: 0 auto 16px;
+  border-radius: 12px;
+  background: radial-gradient(circle at 20% 30%, #e0e3f880 10px, transparent 10px),
+              radial-gradient(circle at 80% 20%, #e0e3f880 8px, transparent 8px),
+              radial-gradient(circle at 60% 70%, #e0e3f880 12px, transparent 12px),
+              #ffffff;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.streak-title {
+  color: #1a1a1b;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+}
+
+.streak-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #1a1a1b;
+}
+
+.streak-number {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.streak-label {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 8px;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stats-card {
+  width: 48%;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.stats-number {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #1a1a1b;
+  margin-bottom: 4px;
+}
+
+.stats-label {
+  font-size: 0.85rem;
+  color: #161617;
+  opacity: 0.8;
+}
+.stats-container .stats-card {
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+  color: #3b4cca; /* color de texto común */
+  box-shadow: 0 2px 8px rgba(59, 76, 202, 0.15);
+  transition: background-color 0.3s ease, filter 0.3s ease;
+}
+
+.stats-container .stats-card ion-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.stats-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #070707;
+}
+
+.stats-label {
+  font-size: 1rem;
+  color: #050505;
+}
+
+/* Colores diferentes para cada card (2 cards por fila) */
+
+.stats-container .stats-row:nth-child(1) .stats-card:nth-child(1) {
+  background: hsl(0, 92%, 71%); /* azul pastel */
+}
+
+.stats-container .stats-row:nth-child(1) .stats-card:nth-child(2) {
+  background: #11ec9f; /* rosa pastel */
+  color: #2cc78e;
+}
+
+.stats-container .stats-row:nth-child(2) .stats-card:nth-child(1) {
+  background: #f97cfb; /* verde pastel */
+  color: #3b8c3b;
+}
+
+.stats-container .stats-row:nth-child(2) .stats-card:nth-child(2) {
+  background: #f1af4a; /* naranja pastel */
+  color: #c0793b;
+}
+
+/* Hover general para todas las cards */
+.stats-container .stats-card:hover {
+  filter: brightness(0.9);
+  cursor: pointer;
+}

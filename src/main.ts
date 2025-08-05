@@ -5,6 +5,15 @@ import { IonicRouteStrategy, provideIonicAngular } from '@ionic/angular/standalo
 import { routes } from './app/app.routes';
 import { AppComponent } from './app/app.component';
 
+import { addIcons } from 'ionicons';
+import { homeOutline, statsChartOutline, personOutline } from 'ionicons/icons';
+
+addIcons({
+  'home-outline': homeOutline,
+  'stats-chart-outline': statsChartOutline,
+  'person-outline': personOutline,
+});
+
 bootstrapApplication(AppComponent, {
   providers: [
     { provide: RouteReuseStrategy, useClass: IonicRouteStrategy },

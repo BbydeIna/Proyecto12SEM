@@ -1,17 +1,107 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 1
-    </ion-title>
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>!! Empezemos tu HabitGo YA !!</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 1</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="container">
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
+    <div class="week-days">
+      <div *ngFor="let day of daysOfWeek; let i = index" class="day-column">
+        <div [ngClass]="{ 'active-day': i === currentDayIndex }">{{ day }}</div>
+        <div class="day-date" *ngIf="i === currentDayIndex">
+          {{ today | date: 'dd MMM' }}
+        </div>
+      </div>
+    </div>
+    <br>
+
+    <div class="cards-grid">
+      <ion-card>
+        <img src="https://i.pinimg.com/736x/86/c6/68/86c668e6a81965f807832c364e0eb9bd.jpg" alt="Tomar agua" class="card-image" />
+        <ion-card-header>
+          <h2>Tomar agua</h2>
+          <h1>75%</h1>
+        </ion-card-header>
+      </ion-card>
+
+      <ion-card>
+        <img src="https://i.pinimg.com/1200x/14/85/2c/14852c25e842a95351d02052e04535db.jpg" alt="Ciclismo" class="card-image" />
+        <ion-card-header>
+          <h2>Ciclismo</h2>
+          <h1>50%</h1>
+        </ion-card-header>
+      </ion-card>
+
+      <ion-card>
+        <img src="https://i.pinimg.com/736x/d7/54/8b/d7548b93186e392b125f26b7a76fdcb5.jpg" alt="Agua" class="card-image" />
+        <ion-card-header>
+          <h2>Agua</h2>
+          <h1>80%</h1>
+        </ion-card-header>
+      </ion-card>
+
+      <ion-card>
+        <img src="https://i.pinimg.com/736x/71/56/5f/71565fc72eb1a7cd21cdb13b8897b26b.jpg" alt="Caminata" class="card-image" />
+        <ion-card-header>
+          <h2>Caminata</h2>
+          <h1>60%</h1>
+        </ion-card-header>
+      </ion-card>
+    </div>
+
+    <h2 class="section-title">Última Actividad</h2>
+
+    <div class="cards-grid-notificacion" style="display: flex; flex-direction: column; gap: 12px; max-width: 350px;">
+
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img src="https://i.pinimg.com/736x/c8/a0/e3/c8a0e3bec33d1ac1489e49771ddba801.jpg" alt="Imagen" style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;">
+        <ion-card-header style="margin: 0; color: black;">Tamar 300 ml de agua</ion-card-header>
+      </ion-card>
+
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img src="https://i.pinimg.com/736x/c9/6b/f4/c96bf4c8c86822adad576985bb2e5786.jpg" alt="Imagen" style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;">
+        <ion-card-header style="margin: 0; color: black;">Camina 10 minutos</ion-card-header>
+      </ion-card>
+
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img src="https://i.pinimg.com/736x/c8/a0/e3/c8a0e3bec33d1ac1489e49771ddba801.jpg" alt="Imagen" style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;">
+        <ion-card-header style="margin: 0; color: black;">Descansa 5 minutos</ion-card-header>
+      </ion-card>
+
+      <ion-card style="display: flex; align-items: center; padding: 10px;">
+        <img src="https://i.pinimg.com/736x/c9/6b/f4/c96bf4c8c86822adad576985bb2e5786.jpg" alt="Imagen" style="width: 40px; height: 40px; border-radius: 50%; margin-right: 12px;">
+        <ion-card-header style="margin: 0; color: black;">Realiza ejercicios de respiración</ion-card-header>
+      </ion-card>
+
+    </div>
+
+  </div>
+
+<ion-fab vertical="bottom" horizontal="end" slot="fixed" style="padding: 1px;">
+  <ion-fab-button routerLink="/tab2">
+    <img src="https://i.pinimg.com/1200x/74/c8/8b/74c88be0bff1d2d83482edfd74c2288b.jpg" alt="Imagen" style="width: 50px; height: 50px; border-radius: 50%;" />
+  </ion-fab-button>
+</ion-fab>
+
+
 </ion-content>

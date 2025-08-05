@@ -1,0 +1,149 @@
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Desafios</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<br>
+<ion-content [fullscreen]="true" class="content-container">
+ <ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 1: Completa el reto diario</div>
+    <div class="card-subtitle">5 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[0] ? 'medium' : 'primary'"
+      (click)="aceptar(0)">
+      {{ aceptados[0] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/12/fe/c2/12fec2acd1b05054c697d716ffa368cf.jpg" alt="desafio1" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 2: Lee un artículo interesante</div>
+    <div class="card-subtitle">3 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[1] ? 'medium' : 'primary'"
+      (click)="aceptar(1)">
+      {{ aceptados[1] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/b0/03/9e/b0039e9bcf2b95e5ccfdad29835dff98.jpg" alt="desafio2" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 3: Haz ejercicio 30 minutos</div>
+    <div class="card-subtitle">4 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[2] ? 'medium' : 'primary'"
+      (click)="aceptar(2)">
+      {{ aceptados[2] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/d6/5d/eb/d65deba3d93e328e33ecc1965d08fa27.jpg" alt="desafio3" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 4: Aprende una palabra nueva</div>
+    <div class="card-subtitle">7 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[3] ? 'medium' : 'primary'"
+      (click)="aceptar(3)">
+      {{ aceptados[3] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/85/32/51/8532516b2146744297c49c303bd0d07e.jpg" alt="desafio4" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 5: Medita durante 10 minutos</div>
+    <div class="card-subtitle">6 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[4] ? 'medium' : 'primary'"
+      (click)="aceptar(4)">
+      {{ aceptados[4] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/cb/d4/34/cbd43480b7227947453cb99a9537a4ec.jpg" alt="desafio5" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 6: Cocina algo saludable</div>
+    <div class="card-subtitle">2 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[5] ? 'medium' : 'primary'"
+      (click)="aceptar(5)">
+      {{ aceptados[5] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/ce/dc/a2/cedca267409fcb1239baf233dbb71f73.jpg" alt="desafio6" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 7: Escribe en tu diario</div>
+    <div class="card-subtitle">4 días a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[6] ? 'medium' : 'primary'"
+      (click)="aceptar(6)">
+      {{ aceptados[6] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/736x/0f/e2/f9/0fe2f914d08b002f040e34ea9fb27093.jpg" alt="desafio7" class="card-img" />
+</ion-card>
+
+<ion-card>
+  <div class="card-left">
+    <div class="card-title">Desafío 8: Ayuda a alguien hoy</div>
+    <div class="card-subtitle">1 día a la semana</div>
+    <ion-button
+      fill="solid"
+      size="small"
+      [color]="aceptados[7] ? 'medium' : 'primary'"
+      (click)="aceptar(7)">
+      {{ aceptados[7] ? 'Aceptado' : 'Acción' }}
+    </ion-button>
+  </div>
+  <img src="https://i.pinimg.com/1200x/42/f5/b7/42f5b725c0353d8e32b2d7d23da1823e.jpg" alt="desafio8" class="card-img" />
+</ion-card>
+
+
+</ion-content>
+

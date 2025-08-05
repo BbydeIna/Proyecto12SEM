@@ -1,23 +1,37 @@
-<!-- DÍAS DE LA SEMANA -->
-<div class="hex-container">
-  <div
-    class="hex"
-    *ngFor="let day of days; let i = index"
-    [ngStyle]="{ 'background-color': getHexagonColor(i) }"
-  >
-    {{ day }}
-  </div>
-</div>
+<ion-header [translucent]="true">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Días de la Semana</ion-title>
+  </ion-toolbar>
+</ion-header>
 
-<!-- BOTONES DE ESTADO -->
-<div class="status-container">
-  <div class="hex clickable" (click)="selectStatus('green')">
-    <p>Victoria</p>
+<ion-content class="ion-padding">
+
+  <!-- DÍAS DE LA SEMANA -->
+  <div class="card-grid">
+    <div *ngFor="let day of days; let i = index" class="day-card" [style.backgroundColor]="getHexagonColor(i)">
+      <span class="day-text">{{ day }}</span>
+    </div>
   </div>
-  <div class="hex clickable" (click)="selectStatus('orange')">
-    <p>Lento</p>
+
+  <h2 style="text-align: center; margin-top: 24px; color: white;">Estado del Día</h2>
+
+  <!-- BOTONES DE ESTADO -->
+  <div class="card-grid">
+    <div class="status-card green" (click)="selectStatus('green')">
+      <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" alt="Victoria">
+      <p>Victoria</p>
+    </div>
+    <div class="status-card orange" (click)="selectStatus('orange')">
+      <img src="https://cdn-icons-png.flaticon.com/512/2210/2210153.png" alt="Lento">
+      <p>Lento</p>
+    </div>
+    <div class="status-card red" (click)="selectStatus('red')">
+      <img src="https://cdn-icons-png.flaticon.com/512/753/753345.png" alt="Retroceso">
+      <p>Retroceso</p>
+    </div>
   </div>
-  <div class="hex clickable" (click)="selectStatus('red')">
-    <p>Retroceso</p>
-  </div>
-</div>
+
+</ion-content>

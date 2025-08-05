@@ -1,0 +1,81 @@
+ :host {
+      ion-content {
+        --background: linear-gradient(135deg, #4251b3fc, #384193, #1f2657);
+      }
+    }
+
+.custom-toolbar {
+  --background: #4049c3;
+  color: #ffffff;
+
+  ion-title,
+  ion-buttons,
+  ion-menu-button {
+    color: #ffffff;
+  }
+}
+
+ion-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ion-card-title {
+  font-size: 1.2rem;
+}
+ion-card-content {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.custom-button {
+  --border-radius: 50px;        /* Ovalado */
+  --padding-start: 40px;        /* Más ancho para oval */
+  --padding-end: 40px;
+  --background: linear-gradient(45deg, #e68525, #ff4747);
+  --color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 6px 15px rgba(0, 71, 171, 0.6);
+  transition: background 0.3s ease;
+}
+
+.custom-button:hover {
+  --background: linear-gradient(45deg, #0d2b67, #222222);
+}
+
+.title-gradient {
+  background: linear-gradient(90deg, #0047ab, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.6rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.text-blue {
+  color: #0047ab;
+  font-weight: 600;
+}
+
+.text-black-blue {
+  background: linear-gradient(90deg, #000000, #0047ab);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+
+.custom-card {
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  background: #fff;
+}

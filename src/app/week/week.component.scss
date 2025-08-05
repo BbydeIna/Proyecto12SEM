@@ -1,33 +1,74 @@
-.hex-container, .status-container {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin: 16px;
-  flex-wrap: wrap;
+:host {
+  ion-content {
+    --background: linear-gradient(135deg, #4251b3fc, #384193, #1f2657);
+  }
 }
 
-.hex {
-  width: 60px;
-  height: 60px;
-  background-color: #ccc;
-  clip-path: polygon(
-    25% 0%, 75% 0%, 100% 50%,
-    75% 100%, 25% 100%, 0% 50%
-  );
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: bold;
+.custom-toolbar {
+  --background: #4049c3; // Azul oscuro
+  color: #ffffff;
+
+  ion-title,
+  ion-buttons,
+  ion-menu-button {
+    color: #ffffff;
+  }
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.day-card {
+  background-color: #1976d2;
   color: white;
-  cursor: default;
+  font-weight: bold;
+  text-align: center;
+  padding: 24px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
 }
 
-.clickable {
+.day-text {
+  font-size: 16px;
+}
+
+.status-card {
+  background-color: white;
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   cursor: pointer;
-  background-color: #888;
+  transition: transform 0.2s ease;
 }
 
-.clickable p {
+.status-card:hover {
+  transform: scale(1.05);
+}
+
+.status-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.status-card p {
   margin: 0;
-  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
+
+.status-card.green p {
+  color: #4caf50;
+}
+.status-card.orange p {
+  color: #ff9800;
+}
+.status-card.red p {
+  color: #f44336;
 }

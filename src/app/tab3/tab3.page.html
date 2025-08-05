@@ -1,17 +1,53 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menú</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item>Inicio</ion-item>
+      <ion-item>Perfil</ion-item>
+      <ion-item>Configuración</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<ion-header [translucent]="true" id="main-content">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button autoHide="false"></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Crear un nuevo Habito</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<br>
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+
+
+
+
+
+
+<ion-content [fullscreen]="true" class="ion-padding custom-content">
+
+  <ion-button expand="block" class="custom-button" (click)="empezarEncuesta()">
+    Configurar mis Hábitos
+  </ion-button>
+
+  <ion-card *ngIf="mostrarResumen" class="ion-margin-top custom-card">
+    <ion-card-header>
+      <ion-card-title class="title-gradient">Resumen de tus Hábitos</ion-card-title>
+      <img src="https://i.pinimg.com/1200x/12/d8/78/12d878bfdfa561c112e089b3d9403770.jpg" alt="Imagen hábitos" class="card-image" />
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong class="text-blue">Hora de levantarse:</strong> <span class="text-black-blue">{{horaLevantarse}}</span></p>
+      <p><strong class="text-blue">Hora de dormir:</strong> <span class="text-black-blue">{{horaDormir}}</span></p>
+      <p><strong class="text-blue">¿Procrastinas?:</strong> <span class="text-black-blue">{{procrastinas}}</span></p>
+      <p><strong class="text-blue">Mejorar:</strong> <span class="text-black-blue">{{mejorar}}</span></p>
+      <p><strong class="text-blue">Otro hábito:</strong> <span class="text-black-blue">{{otroHabito}}</span></p>
+    </ion-card-content>
+  </ion-card>
+
 </ion-content>
